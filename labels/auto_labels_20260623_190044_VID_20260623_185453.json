@@ -1,0 +1,515 @@
+{
+  "metadata": {
+    "source": "ultralytics-yolo-boxes",
+    "model": "yolo11n.pt",
+    "confidence_threshold": 0.35,
+    "imgsz": 960,
+    "processed_frames": 32,
+    "detections_kept": 35,
+    "label_counts": {
+      "bottle": 32,
+      "cup": 1,
+      "keyboard": 1,
+      "laptop": 1
+    },
+    "note": "Boxes are projected into 3D by semantic_label.py / worldrecon.semantics."
+  },
+  "colors": {
+    "unknown": [
+      220,
+      220,
+      220
+    ],
+    "chair": [
+      230,
+      80,
+      80
+    ],
+    "table": [
+      80,
+      130,
+      230
+    ],
+    "desk": [
+      80,
+      130,
+      230
+    ],
+    "floor": [
+      80,
+      180,
+      110
+    ],
+    "wall": [
+      180,
+      180,
+      190
+    ],
+    "monitor": [
+      180,
+      90,
+      220
+    ],
+    "keyboard": [
+      240,
+      190,
+      70
+    ],
+    "plant": [
+      60,
+      170,
+      90
+    ]
+  },
+  "frames": {
+    "frame_00001.jpg": [
+      {
+        "label": "bottle",
+        "box": [
+          391.46,
+          598.61,
+          638.35,
+          1014.93
+        ],
+        "confidence": 0.8451,
+        "source_class": "bottle"
+      }
+    ],
+    "frame_00003.jpg": [
+      {
+        "label": "bottle",
+        "box": [
+          348.92,
+          586.18,
+          599.34,
+          1007.34
+        ],
+        "confidence": 0.871,
+        "source_class": "bottle"
+      }
+    ],
+    "frame_00005.jpg": [
+      {
+        "label": "bottle",
+        "box": [
+          328.33,
+          621.81,
+          572.82,
+          1026.96
+        ],
+        "confidence": 0.8812,
+        "source_class": "bottle"
+      }
+    ],
+    "frame_00007.jpg": [
+      {
+        "label": "bottle",
+        "box": [
+          350.61,
+          601.1,
+          580.21,
+          987.06
+        ],
+        "confidence": 0.8605,
+        "source_class": "bottle"
+      }
+    ],
+    "frame_00009.jpg": [
+      {
+        "label": "bottle",
+        "box": [
+          332.21,
+          493.98,
+          575.99,
+          898.95
+        ],
+        "confidence": 0.7589,
+        "source_class": "bottle"
+      }
+    ],
+    "frame_00011.jpg": [
+      {
+        "label": "bottle",
+        "box": [
+          353.97,
+          512.89,
+          598.38,
+          920.56
+        ],
+        "confidence": 0.6045,
+        "source_class": "bottle"
+      }
+    ],
+    "frame_00013.jpg": [
+      {
+        "label": "bottle",
+        "box": [
+          293.8,
+          537.98,
+          537.55,
+          952.34
+        ],
+        "confidence": 0.7669,
+        "source_class": "bottle"
+      }
+    ],
+    "frame_00015.jpg": [
+      {
+        "label": "bottle",
+        "box": [
+          220.86,
+          598.25,
+          476.85,
+          1023.55
+        ],
+        "confidence": 0.7837,
+        "source_class": "bottle"
+      }
+    ],
+    "frame_00017.jpg": [
+      {
+        "label": "bottle",
+        "box": [
+          280.98,
+          525.13,
+          543.36,
+          951.18
+        ],
+        "confidence": 0.6777,
+        "source_class": "bottle"
+      }
+    ],
+    "frame_00019.jpg": [
+      {
+        "label": "bottle",
+        "box": [
+          334.58,
+          527.68,
+          600.03,
+          954.61
+        ],
+        "confidence": 0.6218,
+        "source_class": "bottle"
+      }
+    ],
+    "frame_00021.jpg": [
+      {
+        "label": "bottle",
+        "box": [
+          328.56,
+          509.22,
+          599.22,
+          954.74
+        ],
+        "confidence": 0.7114,
+        "source_class": "bottle"
+      }
+    ],
+    "frame_00023.jpg": [
+      {
+        "label": "bottle",
+        "box": [
+          267.45,
+          506.27,
+          540.33,
+          963.29
+        ],
+        "confidence": 0.7709,
+        "source_class": "bottle"
+      }
+    ],
+    "frame_00025.jpg": [
+      {
+        "label": "bottle",
+        "box": [
+          296.53,
+          421.65,
+          580.76,
+          895.37
+        ],
+        "confidence": 0.855,
+        "source_class": "bottle"
+      }
+    ],
+    "frame_00027.jpg": [
+      {
+        "label": "bottle",
+        "box": [
+          170.62,
+          423.8,
+          463.0,
+          898.47
+        ],
+        "confidence": 0.8176,
+        "source_class": "bottle"
+      }
+    ],
+    "frame_00029.jpg": [
+      {
+        "label": "bottle",
+        "box": [
+          122.28,
+          446.79,
+          417.57,
+          924.81
+        ],
+        "confidence": 0.85,
+        "source_class": "bottle"
+      }
+    ],
+    "frame_00031.jpg": [
+      {
+        "label": "bottle",
+        "box": [
+          112.16,
+          424.8,
+          415.69,
+          913.71
+        ],
+        "confidence": 0.8057,
+        "source_class": "bottle"
+      }
+    ],
+    "frame_00033.jpg": [
+      {
+        "label": "bottle",
+        "box": [
+          251.89,
+          685.79,
+          604.14,
+          1196.77
+        ],
+        "confidence": 0.7183,
+        "source_class": "bottle"
+      },
+      {
+        "label": "laptop",
+        "box": [
+          477.23,
+          1.5,
+          960.0,
+          387.99
+        ],
+        "confidence": 0.5133,
+        "source_class": "laptop"
+      }
+    ],
+    "frame_00035.jpg": [
+      {
+        "label": "bottle",
+        "box": [
+          242.58,
+          669.56,
+          565.13,
+          1126.19
+        ],
+        "confidence": 0.7432,
+        "source_class": "bottle"
+      }
+    ],
+    "frame_00037.jpg": [
+      {
+        "label": "bottle",
+        "box": [
+          255.31,
+          696.27,
+          556.82,
+          1144.16
+        ],
+        "confidence": 0.5895,
+        "source_class": "bottle"
+      }
+    ],
+    "frame_00039.jpg": [
+      {
+        "label": "bottle",
+        "box": [
+          300.23,
+          721.71,
+          587.36,
+          1169.87
+        ],
+        "confidence": 0.8192,
+        "source_class": "bottle"
+      }
+    ],
+    "frame_00041.jpg": [
+      {
+        "label": "bottle",
+        "box": [
+          292.15,
+          629.18,
+          565.13,
+          1082.81
+        ],
+        "confidence": 0.9061,
+        "source_class": "bottle"
+      }
+    ],
+    "frame_00043.jpg": [
+      {
+        "label": "bottle",
+        "box": [
+          346.18,
+          654.8,
+          629.52,
+          1137.97
+        ],
+        "confidence": 0.8915,
+        "source_class": "bottle"
+      },
+      {
+        "label": "keyboard",
+        "box": [
+          599.55,
+          373.1,
+          957.72,
+          553.02
+        ],
+        "confidence": 0.3946,
+        "source_class": "keyboard"
+      }
+    ],
+    "frame_00045.jpg": [
+      {
+        "label": "bottle",
+        "box": [
+          446.56,
+          690.41,
+          745.85,
+          1194.12
+        ],
+        "confidence": 0.8699,
+        "source_class": "bottle"
+      }
+    ],
+    "frame_00047.jpg": [
+      {
+        "label": "bottle",
+        "box": [
+          308.06,
+          632.51,
+          616.29,
+          1156.88
+        ],
+        "confidence": 0.8218,
+        "source_class": "bottle"
+      }
+    ],
+    "frame_00049.jpg": [
+      {
+        "label": "cup",
+        "box": [
+          416.34,
+          608.26,
+          818.3,
+          1265.21
+        ],
+        "confidence": 0.6401,
+        "source_class": "cup"
+      },
+      {
+        "label": "bottle",
+        "box": [
+          416.11,
+          604.05,
+          817.57,
+          1261.33
+        ],
+        "confidence": 0.5764,
+        "source_class": "bottle"
+      }
+    ],
+    "frame_00051.jpg": [
+      {
+        "label": "bottle",
+        "box": [
+          437.08,
+          666.65,
+          818.71,
+          1282.72
+        ],
+        "confidence": 0.6669,
+        "source_class": "bottle"
+      }
+    ],
+    "frame_00053.jpg": [
+      {
+        "label": "bottle",
+        "box": [
+          487.07,
+          523.66,
+          889.25,
+          1146.69
+        ],
+        "confidence": 0.779,
+        "source_class": "bottle"
+      }
+    ],
+    "frame_00055.jpg": [
+      {
+        "label": "bottle",
+        "box": [
+          505.18,
+          567.72,
+          939.46,
+          1216.81
+        ],
+        "confidence": 0.8324,
+        "source_class": "bottle"
+      }
+    ],
+    "frame_00057.jpg": [
+      {
+        "label": "bottle",
+        "box": [
+          581.06,
+          498.3,
+          960.0,
+          1129.5
+        ],
+        "confidence": 0.785,
+        "source_class": "bottle"
+      }
+    ],
+    "frame_00059.jpg": [
+      {
+        "label": "bottle",
+        "box": [
+          615.59,
+          520.53,
+          960.0,
+          1087.83
+        ],
+        "confidence": 0.7705,
+        "source_class": "bottle"
+      }
+    ],
+    "frame_00061.jpg": [
+      {
+        "label": "bottle",
+        "box": [
+          643.36,
+          610.54,
+          953.29,
+          1096.77
+        ],
+        "confidence": 0.7547,
+        "source_class": "bottle"
+      }
+    ],
+    "frame_00063.jpg": [
+      {
+        "label": "bottle",
+        "box": [
+          583.32,
+          448.29,
+          887.96,
+          917.72
+        ],
+        "confidence": 0.8272,
+        "source_class": "bottle"
+      }
+    ]
+  }
+}

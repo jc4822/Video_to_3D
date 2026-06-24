@@ -1,0 +1,194 @@
+{
+  "colors": {
+    "chair": [
+      230,
+      80,
+      80
+    ],
+    "table": [
+      80,
+      130,
+      230
+    ],
+    "floor": [
+      80,
+      180,
+      110
+    ],
+    "wall": [
+      180,
+      180,
+      190
+    ]
+  },
+  "frames": {
+    "frame_00001.jpg": [
+      {
+        "label": "chair",
+        "box": [
+          100,
+          100,
+          500,
+          600
+        ],
+        "note": "Replace this example box with real pixel coordinates."
+      }
+    ],
+    "frame_00006.jpg": [
+      {
+        "label": "chair",
+        "box": [
+          100,
+          100,
+          500,
+          600
+        ],
+        "note": "Replace this example box with real pixel coordinates."
+      }
+    ],
+    "frame_00011.jpg": [
+      {
+        "label": "chair",
+        "box": [
+          100,
+          100,
+          500,
+          600
+        ],
+        "note": "Replace this example box with real pixel coordinates."
+      }
+    ],
+    "frame_00016.jpg": [
+      {
+        "label": "chair",
+        "box": [
+          100,
+          100,
+          500,
+          600
+        ],
+        "note": "Replace this example box with real pixel coordinates."
+      }
+    ],
+    "frame_00021.jpg": [
+      {
+        "label": "chair",
+        "box": [
+          100,
+          100,
+          500,
+          600
+        ],
+        "note": "Replace this example box with real pixel coordinates."
+      }
+    ],
+    "frame_00026.jpg": [
+      {
+        "label": "chair",
+        "box": [
+          100,
+          100,
+          500,
+          600
+        ],
+        "note": "Replace this example box with real pixel coordinates."
+      }
+    ],
+    "frame_00031.jpg": [
+      {
+        "label": "chair",
+        "box": [
+          100,
+          100,
+          500,
+          600
+        ],
+        "note": "Replace this example box with real pixel coordinates."
+      }
+    ],
+    "frame_00036.jpg": [
+      {
+        "label": "chair",
+        "box": [
+          100,
+          100,
+          500,
+          600
+        ],
+        "note": "Replace this example box with real pixel coordinates."
+      }
+    ],
+    "frame_00041.jpg": [
+      {
+        "label": "chair",
+        "box": [
+          100,
+          100,
+          500,
+          600
+        ],
+        "note": "Replace this example box with real pixel coordinates."
+      }
+    ],
+    "frame_00046.jpg": [
+      {
+        "label": "chair",
+        "box": [
+          100,
+          100,
+          500,
+          600
+        ],
+        "note": "Replace this example box with real pixel coordinates."
+      }
+    ],
+    "frame_00051.jpg": [
+      {
+        "label": "chair",
+        "box": [
+          100,
+          100,
+          500,
+          600
+        ],
+        "note": "Replace this example box with real pixel coordinates."
+      }
+    ],
+    "frame_00056.jpg": [
+      {
+        "label": "chair",
+        "box": [
+          100,
+          100,
+          500,
+          600
+        ],
+        "note": "Replace this example box with real pixel coordinates."
+      }
+    ],
+    "frame_00061.jpg": [
+      {
+        "label": "chair",
+        "box": [
+          100,
+          100,
+          500,
+          600
+        ],
+        "note": "Replace this example box with real pixel coordinates."
+      }
+    ],
+    "frame_00063.jpg": [
+      {
+        "label": "chair",
+        "box": [
+          100,
+          100,
+          500,
+          600
+        ],
+        "note": "Replace this example box with real pixel coordinates."
+      }
+    ]
+  }
+}

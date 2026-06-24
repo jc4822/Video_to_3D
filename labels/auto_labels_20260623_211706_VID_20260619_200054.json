@@ -1,0 +1,535 @@
+{
+  "metadata": {
+    "source": "ultralytics-yolo-boxes",
+    "model": "yolo11n.pt",
+    "confidence_threshold": 0.35,
+    "imgsz": 960,
+    "processed_frames": 35,
+    "detections_kept": 37,
+    "label_counts": {
+      "cup": 1,
+      "keyboard": 1,
+      "laptop": 8,
+      "mouse": 27
+    },
+    "note": "Boxes are projected into 3D by semantic_label.py / worldrecon.semantics."
+  },
+  "colors": {
+    "unknown": [
+      220,
+      220,
+      220
+    ],
+    "chair": [
+      230,
+      80,
+      80
+    ],
+    "table": [
+      80,
+      130,
+      230
+    ],
+    "desk": [
+      80,
+      130,
+      230
+    ],
+    "floor": [
+      80,
+      180,
+      110
+    ],
+    "wall": [
+      180,
+      180,
+      190
+    ],
+    "monitor": [
+      180,
+      90,
+      220
+    ],
+    "keyboard": [
+      240,
+      190,
+      70
+    ],
+    "plant": [
+      60,
+      170,
+      90
+    ]
+  },
+  "frames": {
+    "frame_00001.jpg": [
+      {
+        "label": "mouse",
+        "box": [
+          308.63,
+          590.51,
+          957.72,
+          1071.97
+        ],
+        "confidence": 0.627,
+        "source_class": "mouse"
+      }
+    ],
+    "frame_00003.jpg": [
+      {
+        "label": "mouse",
+        "box": [
+          368.72,
+          613.83,
+          960.0,
+          1096.24
+        ],
+        "confidence": 0.4006,
+        "source_class": "mouse"
+      }
+    ],
+    "frame_00005.jpg": [
+      {
+        "label": "mouse",
+        "box": [
+          387.83,
+          665.29,
+          948.59,
+          1170.22
+        ],
+        "confidence": 0.7421,
+        "source_class": "mouse"
+      }
+    ],
+    "frame_00007.jpg": [
+      {
+        "label": "mouse",
+        "box": [
+          388.91,
+          679.13,
+          904.4,
+          1218.42
+        ],
+        "confidence": 0.8852,
+        "source_class": "mouse"
+      }
+    ],
+    "frame_00009.jpg": [
+      {
+        "label": "mouse",
+        "box": [
+          362.43,
+          683.81,
+          827.93,
+          1271.76
+        ],
+        "confidence": 0.8506,
+        "source_class": "mouse"
+      }
+    ],
+    "frame_00011.jpg": [],
+    "frame_00013.jpg": [],
+    "frame_00015.jpg": [
+      {
+        "label": "mouse",
+        "box": [
+          257.97,
+          680.4,
+          748.24,
+          1329.98
+        ],
+        "confidence": 0.7254,
+        "source_class": "mouse"
+      }
+    ],
+    "frame_00017.jpg": [],
+    "frame_00019.jpg": [
+      {
+        "label": "mouse",
+        "box": [
+          125.26,
+          633.08,
+          722.83,
+          1246.55
+        ],
+        "confidence": 0.6216,
+        "source_class": "mouse"
+      }
+    ],
+    "frame_00021.jpg": [
+      {
+        "label": "mouse",
+        "box": [
+          98.84,
+          597.75,
+          778.81,
+          1157.21
+        ],
+        "confidence": 0.7806,
+        "source_class": "mouse"
+      }
+    ],
+    "frame_00023.jpg": [
+      {
+        "label": "mouse",
+        "box": [
+          40.19,
+          594.17,
+          773.43,
+          1110.78
+        ],
+        "confidence": 0.9273,
+        "source_class": "mouse"
+      }
+    ],
+    "frame_00025.jpg": [
+      {
+        "label": "mouse",
+        "box": [
+          0.43,
+          642.74,
+          734.74,
+          1166.65
+        ],
+        "confidence": 0.8504,
+        "source_class": "mouse"
+      },
+      {
+        "label": "laptop",
+        "box": [
+          0.0,
+          0.2,
+          276.35,
+          189.67
+        ],
+        "confidence": 0.7771,
+        "source_class": "laptop"
+      }
+    ],
+    "frame_00027.jpg": [
+      {
+        "label": "mouse",
+        "box": [
+          1.23,
+          711.63,
+          596.7,
+          1243.44
+        ],
+        "confidence": 0.9754,
+        "source_class": "mouse"
+      },
+      {
+        "label": "laptop",
+        "box": [
+          0.2,
+          0.5,
+          364.39,
+          184.39
+        ],
+        "confidence": 0.7274,
+        "source_class": "laptop"
+      }
+    ],
+    "frame_00029.jpg": [
+      {
+        "label": "mouse",
+        "box": [
+          1.67,
+          717.88,
+          600.7,
+          1225.63
+        ],
+        "confidence": 0.951,
+        "source_class": "mouse"
+      },
+      {
+        "label": "laptop",
+        "box": [
+          3.43,
+          0.4,
+          564.78,
+          139.45
+        ],
+        "confidence": 0.6867,
+        "source_class": "laptop"
+      }
+    ],
+    "frame_00031.jpg": [
+      {
+        "label": "mouse",
+        "box": [
+          0.2,
+          656.88,
+          449.93,
+          1126.01
+        ],
+        "confidence": 0.6458,
+        "source_class": "mouse"
+      },
+      {
+        "label": "laptop",
+        "box": [
+          5.25,
+          0.64,
+          738.35,
+          125.06
+        ],
+        "confidence": 0.4123,
+        "source_class": "laptop"
+      },
+      {
+        "label": "keyboard",
+        "box": [
+          2.58,
+          0.56,
+          734.54,
+          123.24
+        ],
+        "confidence": 0.4,
+        "source_class": "keyboard"
+      }
+    ],
+    "frame_00033.jpg": [
+      {
+        "label": "mouse",
+        "box": [
+          0.52,
+          593.23,
+          406.06,
+          1069.0
+        ],
+        "confidence": 0.7705,
+        "source_class": "mouse"
+      }
+    ],
+    "frame_00035.jpg": [
+      {
+        "label": "mouse",
+        "box": [
+          1.9,
+          587.25,
+          308.16,
+          1022.76
+        ],
+        "confidence": 0.7799,
+        "source_class": "mouse"
+      }
+    ],
+    "frame_00037.jpg": [
+      {
+        "label": "mouse",
+        "box": [
+          2.8,
+          590.76,
+          363.18,
+          1080.02
+        ],
+        "confidence": 0.8321,
+        "source_class": "mouse"
+      }
+    ],
+    "frame_00039.jpg": [
+      {
+        "label": "mouse",
+        "box": [
+          1.85,
+          589.76,
+          336.06,
+          1077.32
+        ],
+        "confidence": 0.4531,
+        "source_class": "mouse"
+      }
+    ],
+    "frame_00041.jpg": [
+      {
+        "label": "mouse",
+        "box": [
+          0.75,
+          649.35,
+          482.56,
+          1155.99
+        ],
+        "confidence": 0.5044,
+        "source_class": "mouse"
+      }
+    ],
+    "frame_00043.jpg": [
+      {
+        "label": "mouse",
+        "box": [
+          0.69,
+          650.61,
+          489.23,
+          1159.86
+        ],
+        "confidence": 0.7135,
+        "source_class": "mouse"
+      },
+      {
+        "label": "laptop",
+        "box": [
+          664.94,
+          88.61,
+          955.56,
+          301.79
+        ],
+        "confidence": 0.447,
+        "source_class": "laptop"
+      }
+    ],
+    "frame_00045.jpg": [
+      {
+        "label": "mouse",
+        "box": [
+          2.01,
+          735.87,
+          578.57,
+          1259.07
+        ],
+        "confidence": 0.7137,
+        "source_class": "mouse"
+      }
+    ],
+    "frame_00047.jpg": [
+      {
+        "label": "mouse",
+        "box": [
+          1.46,
+          841.44,
+          775.47,
+          1344.76
+        ],
+        "confidence": 0.5378,
+        "source_class": "mouse"
+      }
+    ],
+    "frame_00049.jpg": [
+      {
+        "label": "laptop",
+        "box": [
+          284.8,
+          7.45,
+          957.68,
+          471.89
+        ],
+        "confidence": 0.6484,
+        "source_class": "laptop"
+      },
+      {
+        "label": "mouse",
+        "box": [
+          0.0,
+          910.46,
+          874.3,
+          1392.78
+        ],
+        "confidence": 0.5644,
+        "source_class": "mouse"
+      }
+    ],
+    "frame_00051.jpg": [
+      {
+        "label": "mouse",
+        "box": [
+          0.0,
+          1039.58,
+          948.4,
+          1620.54
+        ],
+        "confidence": 0.8825,
+        "source_class": "mouse"
+      },
+      {
+        "label": "laptop",
+        "box": [
+          13.39,
+          0.28,
+          958.07,
+          509.14
+        ],
+        "confidence": 0.8721,
+        "source_class": "laptop"
+      }
+    ],
+    "frame_00053.jpg": [
+      {
+        "label": "mouse",
+        "box": [
+          21.14,
+          1072.29,
+          956.1,
+          1699.96
+        ],
+        "confidence": 0.8768,
+        "source_class": "mouse"
+      },
+      {
+        "label": "laptop",
+        "box": [
+          0.92,
+          0.0,
+          695.63,
+          517.3
+        ],
+        "confidence": 0.8749,
+        "source_class": "laptop"
+      }
+    ],
+    "frame_00055.jpg": [
+      {
+        "label": "mouse",
+        "box": [
+          87.82,
+          843.52,
+          832.4,
+          1493.28
+        ],
+        "confidence": 0.9611,
+        "source_class": "mouse"
+      },
+      {
+        "label": "cup",
+        "box": [
+          696.09,
+          86.48,
+          831.45,
+          273.62
+        ],
+        "confidence": 0.3999,
+        "source_class": "cup"
+      }
+    ],
+    "frame_00057.jpg": [],
+    "frame_00059.jpg": [
+      {
+        "label": "mouse",
+        "box": [
+          265.82,
+          660.51,
+          898.92,
+          1385.83
+        ],
+        "confidence": 0.3764,
+        "source_class": "mouse"
+      }
+    ],
+    "frame_00061.jpg": [],
+    "frame_00063.jpg": [],
+    "frame_00065.jpg": [],
+    "frame_00067.jpg": [],
+    "frame_00068.jpg": [
+      {
+        "label": "mouse",
+        "box": [
+          418.42,
+          443.7,
+          958.63,
+          878.21
+        ],
+        "confidence": 0.6241,
+        "source_class": "mouse"
+      }
+    ]
+  }
+}
