@@ -1,0 +1,158 @@
+{
+  "workspace": "C:\\Users\\A\\Desktop\\Humanoid\\outputs\\runs\\20260623_190044_VID_20260623_185453",
+  "input_cloud": "C:\\Users\\A\\Desktop\\Humanoid\\outputs\\runs\\20260623_190044_VID_20260623_185453\\artifacts\\scene_clean.ply",
+  "output_cloud": "C:\\Users\\A\\Desktop\\Humanoid\\outputs\\runs\\20260623_190044_VID_20260623_185453\\artifacts\\scene_semantic.ply",
+  "report": "C:\\Users\\A\\Desktop\\Humanoid\\outputs\\runs\\20260623_190044_VID_20260623_185453\\artifacts\\semantic_report.json",
+  "annotations": "C:\\Users\\A\\Desktop\\Humanoid\\outputs\\runs\\20260623_190044_VID_20260623_185453\\artifacts\\scene_semantic_labels.json",
+  "labels_file": "C:\\Users\\A\\Desktop\\Humanoid\\labels\\auto_labels_20260623_190044_VID_20260623_185453.json",
+  "total_points": 327715,
+  "labelled_points": 227448,
+  "labelled_fraction": 0.6940420792456861,
+  "label_counts": {
+    "bottle": 215025,
+    "cup": 5405,
+    "keyboard": 916,
+    "laptop": 6102,
+    "unknown": 100267
+  },
+  "used_labelled_frames": [
+    "frame_00001.jpg",
+    "frame_00003.jpg",
+    "frame_00005.jpg",
+    "frame_00007.jpg",
+    "frame_00009.jpg",
+    "frame_00011.jpg",
+    "frame_00013.jpg",
+    "frame_00015.jpg",
+    "frame_00017.jpg",
+    "frame_00019.jpg",
+    "frame_00021.jpg",
+    "frame_00023.jpg",
+    "frame_00025.jpg",
+    "frame_00027.jpg",
+    "frame_00029.jpg",
+    "frame_00031.jpg",
+    "frame_00033.jpg",
+    "frame_00035.jpg",
+    "frame_00037.jpg",
+    "frame_00039.jpg",
+    "frame_00041.jpg",
+    "frame_00043.jpg",
+    "frame_00045.jpg",
+    "frame_00047.jpg",
+    "frame_00049.jpg",
+    "frame_00051.jpg",
+    "frame_00053.jpg",
+    "frame_00055.jpg",
+    "frame_00057.jpg",
+    "frame_00059.jpg",
+    "frame_00061.jpg",
+    "frame_00063.jpg"
+  ],
+  "num_label_boxes": 35,
+  "label_colors": {
+    "unknown": [
+      220,
+      220,
+      220
+    ],
+    "chair": [
+      230,
+      80,
+      80
+    ],
+    "table": [
+      80,
+      130,
+      230
+    ],
+    "desk": [
+      80,
+      130,
+      230
+    ],
+    "floor": [
+      80,
+      180,
+      110
+    ],
+    "wall": [
+      180,
+      180,
+      190
+    ],
+    "monitor": [
+      180,
+      90,
+      220
+    ],
+    "keyboard": [
+      240,
+      190,
+      70
+    ],
+    "plant": [
+      60,
+      170,
+      90
+    ]
+  },
+  "label_annotations": [
+    {
+      "label": "bottle",
+      "count": 215025,
+      "center": [
+        1.7416266098988253,
+        1.7000861615118632,
+        3.105666394059638
+      ],
+      "color": [
+        128,
+        215,
+        194
+      ]
+    },
+    {
+      "label": "cup",
+      "count": 5405,
+      "center": [
+        3.354326951844141,
+        2.847359653816818,
+        1.790651626320044
+      ],
+      "color": [
+        219,
+        155,
+        99
+      ]
+    },
+    {
+      "label": "keyboard",
+      "count": 916,
+      "center": [
+        8.053558352993045,
+        1.5221536626071388,
+        2.5020027987691513
+      ],
+      "color": [
+        240,
+        190,
+        70
+      ]
+    },
+    {
+      "label": "laptop",
+      "count": 6102,
+      "center": [
+        0.3139764783511403,
+        -3.396622345657358,
+        10.19533163923182
+      ],
+      "color": [
+        179,
+        222,
+        197
+      ]
+    }
+  ]
+}
